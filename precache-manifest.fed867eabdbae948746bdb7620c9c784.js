@@ -1,31 +1,35 @@
 self.__precacheManifest = [
   {
-    "revision": "f50b0acebe89e5b0309f",
-    "url": "./static/css/main.8f50f93d.chunk.css"
+    "revision": "2850b63dc4398a3638e2",
+    "url": "./static/css/main.9d0c2332.chunk.css"
   },
   {
-    "revision": "f50b0acebe89e5b0309f",
-    "url": "./static/js/main.f50b0ace.chunk.js"
+    "revision": "2850b63dc4398a3638e2",
+    "url": "./static/js/main.2850b63d.chunk.js"
   },
   {
-    "revision": "21ef00479614df233142",
-    "url": "./static/js/1.21ef0047.chunk.js"
+    "revision": "a34f52ee5af7eb8077ff",
+    "url": "./static/js/1.a34f52ee.chunk.js"
   },
   {
     "revision": "4a686d48d5a089750c49",
     "url": "./static/js/runtime~main.4a686d48.js"
   },
   {
-    "revision": "dc9e3c17fce264f69fa6deffe6459f71",
-    "url": "./static/media/Gotham-Bold.dc9e3c17.woff"
+    "revision": "24331b29cec31a252f88d84de52192f3",
+    "url": "./static/media/Gotham-Bold.24331b29.eot"
   },
   {
     "revision": "b698a834f12c415da8c07904337e5d05",
     "url": "./static/media/Gotham-Bold.b698a834.ttf"
   },
   {
-    "revision": "24331b29cec31a252f88d84de52192f3",
-    "url": "./static/media/Gotham-Bold.24331b29.eot"
+    "revision": "dc9e3c17fce264f69fa6deffe6459f71",
+    "url": "./static/media/Gotham-Bold.dc9e3c17.woff"
+  },
+  {
+    "revision": "0151ff2af74e456892ef45fa5d9f3f72",
+    "url": "./static/media/GothamMedium.0151ff2a.woff"
   },
   {
     "revision": "df40e5c5135c2ab2d7098e70e5217f62",
@@ -36,8 +40,8 @@ self.__precacheManifest = [
     "url": "./static/media/GothamMedium.7ecfa91d.ttf"
   },
   {
-    "revision": "0151ff2af74e456892ef45fa5d9f3f72",
-    "url": "./static/media/GothamMedium.0151ff2a.woff"
+    "revision": "bb5a4de60456f1e72d5ecd9692d0c65b",
+    "url": "./static/media/nemesis_grant-webfont.bb5a4de6.woff2"
   },
   {
     "revision": "97ef5ff601c02350f557457fb10ec7c7",
@@ -52,15 +56,11 @@ self.__precacheManifest = [
     "url": "./static/media/CachetStd-Book.f4d835ca.woff"
   },
   {
-    "revision": "bb5a4de60456f1e72d5ecd9692d0c65b",
-    "url": "./static/media/nemesis_grant-webfont.bb5a4de6.woff2"
-  },
-  {
     "revision": "6c65583ed186f0080dd0ebcad5c35b22",
     "url": "./static/media/italy.6c65583e.svg"
   },
   {
-    "revision": "73505aa3321bf3871fc8d1907a355d8d",
+    "revision": "0330c9057d05ae7ee13f9088a05d67d8",
     "url": "./index.html"
   }
 ];
