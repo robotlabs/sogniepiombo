@@ -1,0 +1,392 @@
+{
+  "copy": {
+    "homepage": {
+      "it": "Home",
+      "eng": "Home"
+    },
+    "back": {
+      "it": "Indietro",
+      "eng": "Back"
+    },
+    "facts": {
+      "it": "I fatti",
+      "eng": "Facts"
+    },
+    "search": {
+      "it": "Cerca",
+      "eng": "Search"
+    },
+    "eventi": {
+      "it": "Eventi",
+      "eng": "Events"
+    },
+    "contesto": {
+      "it": "Contesto",
+      "eng": "Context"
+    },
+    "ritratti": {
+      "it": "Ritratti",
+      "eng": "Portraits"
+    },
+    "rilevanti": {
+      "it": "I piu' rilevanti",
+      "eng": "Most relevant"
+    },
+    "allEvents": {
+      "it": "Tutti gli eventi",
+      "eng": "All events"
+    },
+    "parole": {
+      "it": "Parole",
+      "eng": "Words"
+    },
+    "ricerca": {
+      "it": "Ricerca:",
+      "eng": "Search:"
+    },
+    "anno": {
+      "it": "Anno",
+      "eng": "Year"
+    },
+    "chisiamo": {
+      "it": "Cosa, chi, perchè",
+      "eng": "About"
+    },
+    "prossimo": {
+      "it": "Prossimo",
+      "eng": "Next"
+    },
+    "approfondisci": {
+      "it": "Approfondisci",
+      "eng": "More"
+    },
+    "titleCopy1": {
+      "it": "ANNI",
+      "eng": "YEARS"
+    },
+    "titleCopy2": {
+      "it": "DI",
+      "eng": "OF"
+    },
+    "titleCopy3Bis1": {
+      "it": "PIOMBO",
+      "eng": "VIOLENCE"
+    },
+    "titleCopy3Bis2": {
+      "it": "STRAGI",
+      "eng": "MASSACRES"
+    },
+    "titleCopy3Bis3": {
+      "it": "SOGNI",
+      "eng": "DREAMS"
+    },
+    "subCopy1": {
+      "it": "LE IDEE",
+      "eng": "THE IDEAS"
+    },
+    "subCopy2": {
+      "it": "CHE",
+      "eng": "THAT"
+    },
+    "subCopy3": {
+      "it": "DIVENTARONO",
+      "eng": "BECAME"
+    },
+    "subCopy4": {
+      "it": "ODIO",
+      "eng": "HATE"
+    },
+    "morti": {
+      "it": "Morti",
+      "eng": "Killed"
+    },
+    "feriti": {
+      "it": "Feriti",
+      "eng": "Injured"
+    },
+    "aboutTitle": {
+      "it": "Racconto di un decennio. Eventi, contesto, ritratti, parole.",
+      "eng": "The events, the historical context, the words, the personages"
+    },
+    "aboutSubtitle": {
+      "it": "Una esplosione di vitalità, entusiasmo, cambiamento. Un desiderio di libertà, nuovi diritti, pace e sviluppo per tutti i popoli della terra ... Un nuovo modo di stare nel mondo.",
+      "eng": "A timeline, starting from 68 until the Bologna massacre. "
+    },
+    "aboutCopy": {
+      "it": "Prima le lotte nelle Università, poi gli studenti escono fuori, pervadono ogni spazio, aprono le porte di tutte le istituzioni. Fanno i picchetti davanti alle fabbriche, si alleano con gli operai, parlano, progettano, aggregano... Inizia una lunga marcia per trasformare la società. In Europa la “Contestazione” trova i suoi canali e le sue vie, penetra nella vita delle persone e nella società.<br></br>In Italia non è così. Arriva nel 1969 la bomba di piazza Fontana, la strategia della tensione, il terrorismo...<br></br>Ci siamo interrogati su cosa è successo in quegli anni così violenti (al limite della guerra civile) e così impegnati, creativi. Anni di sogni, trasformazione sociale, stragi, attentati quotidiani... Un lungo decennio raccontato da cronache, inchieste, film, sintesi storiche, monografie, memorie… E continuano a uscire nuove ricostruzioni e punti di vista, anche romanzi su vicende personali e collettive. Non vi è ancora un racconto “completo” e condiviso (né crediamo vi sarà mai) su un periodo così complesso.<br></br>Noi abbiamo pensato di fare un lavoro diverso, raccontarvi una storia “spezzettata”, una linea del tempo verticale e orizzontale. Anno per anno e seguendo quattro percorsi: gli eventi, il contesto, i ritratti, le parole. Separati e intrecciati. Potete prendervi tutto il tempo che volete e costruire un grande puzzle. Seguire il percorso disegnato o isolare singoli aspetti, iniziare dalla conclusione o da un anno particolare.",
+      "eng": "We often wondered what happened in those years like this violent (bordering on civil war) and so committed, creative. Years of daily massacres and attacks reported in the news, from field interpretations, investigations, films... then from synthesis historical, monographs, memoirs... And new ones continue to emerge reconstructions and points of view, even novels about personal events and family members. Yet there is still no “complete” and shared story (nor do we believe there ever will be) over such a complex period; Yes is hypothesized that perhaps a novel, but a great novel, could recompose a picture that clarifies the dark corners, the truths hidden, the thousand dramas of people and families. We thought to do a different job, tell you a “chopped” story, year by year and following four lines: the events, the context, the words, portraits. Separate and intertwined lines. The times of scrolling is slow, you can take your time and build a great puzzle. Follow the drawn path or isolate individuals wait, start from the conclusion or from a particular year...We spent four years and for us it was an experience knowledge and suffering."
+    },
+    "aboutFooter": {
+      "it": "Paolo Cascavilla e Roberto Cascavilla <br></br> <strong>Paolo Cascavilla</strong>, docente di italiano e latino nei licei, responsabile e collaboratore di giornali su temi socio – culturali. Ha scritto opere narrative e saggistiche. Negli anni Settanta è impegnato in esperienze di teatro, cineforum, bollettini, giornali...<br></br><strong>Roberto Cascavilla</strong> è un matematico. Lavora nel campo dell’innovazione e della comunicazione.  E’ vissuto a lungo a Londra. Ha sviluppato un interesse per la storia, e per quella del Novecento in particolare (le origini del fascismo e il decennio degli anni Settanta). E’ nato proprio a metà degli anni settanta.",
+      "eng": "Paolo Cascavilla and Roberto Cascavilla <br></br><strong>Paolo Cascavilla</strong>, teacher of Italian and Latin in high schools, contributor and editor for newspapers on social and cultural topics. He has written both fiction and non-fiction works. In the Seventies, he was involved in theater, film clubs, newsletters, newspapers...<br></br><strong>Roberto Cascavilla</strong> is a mathematician. He works in the field of innovation and communication. He lived in London for many years. He developed an interest in history, particularly 20th-century history (the origins of fascism and the decade of the Seventies). He was born right in the middle of the Seventies."
+    },
+
+    "dataSlide1": {
+      "dato": 657,
+      "copy": {
+        "it": "I gruppi terroristici operativi in italia  tra il 1969 e il 1982",
+        "eng": "Terrorist groups active in Italy between 1969 and 1982"
+      }
+    },
+    "dataSlide2": {
+      "dato": "15000",
+      "copy": {
+        "it": "arresti per terrorismo nel solo 1977",
+        "eng": "arrests for terrorism in 1977 alone"
+      }
+    },
+    "dataSlide4": {
+      "dato": 135,
+      "copy": {
+        "it": "ammazzati dalle stragi neofasciste. 8 gli attentati",
+        "eng": "killed by the neofascists massacres"
+      }
+    },
+    "dataSlide5": {
+      "dato": 84,
+      "copy": {
+        "it": "Uccisi dalle brigate rosse",
+        "eng": "killed by the red brigades"
+      }
+    },
+    "dataSlide6": {
+      "dato": 61,
+      "copy": {
+        "it": "Uccisi tra le forze dell'ordine",
+        "eng": "Policemen killed"
+      }
+    },
+    "dataSlide7": {
+      "dato": 512,
+      "copy": {
+        "it": "I Morti ammazzati tra il 1969 e il 1980 in Italia",
+        "eng": "Had been killed between 1969 and 1980 in Italy"
+      }
+    },
+    "dataSlideEnd1": {
+      "copy": {
+        "it": "Cosa e' successo",
+        "eng": "What happened"
+      }
+    },
+    "dataSlideEnd2": {
+      "copy": {
+        "it": "Abbiamo ripercorso gli eventi",
+        "eng": "We went through the events"
+      }
+    },
+    "dataSlideEnd3": {
+      "copy": {
+        "it": "dal 68 fino a alla strage di bologna",
+        "eng": "from 68 to 80"
+      }
+    },
+    "slide7": {
+      "dato": 512,
+      "copy1": {
+        "it": "I Morti ammazzati tra il 1969 e il 1980 in Italia",
+        "eng": "Had been killed between 1969 and 1980 in Italy"
+      }
+    },
+    "slide6": {
+      "dato": 61,
+      "copy1": {
+        "it": "Uccisi tra le forze dell'ordine",
+        "eng": "Policemen killed"
+      }
+    },
+    "slide3": {
+      "dato": 8,
+      "copy1": {
+        "it": "stragi neofasciste tra il 1969 e il 1984",
+        "eng": "8 neofascist massacres between 1969 and 1984"
+      },
+      "lestragi": [
+        {
+          "name": "Piazza Fontana",
+          "dead": 17,
+          "injured": 88,
+          "date": "12.12.1969"
+        },
+        {
+          "name": "Gioia Tauro",
+          "dead": 6,
+          "injured": 66,
+          "date": "22.07.1970"
+        },
+        {
+          "name": "Peteano",
+          "dead": 3,
+          "injured": 2,
+          "date": "31.05.1972"
+        },
+        {
+          "name": "Questura di Milano",
+          "dead": 4,
+          "injured": 52,
+          "date": "17.05.1973"
+        },
+        {
+          "name": "piazza della Loggia",
+          "dead": 8,
+          "injured": 102,
+          "date": "28.05.1974"
+        },
+        {
+          "name": "Italicus",
+          "dead": 12,
+          "injured": 105,
+          "date": "28.05.1974"
+        },
+        {
+          "name": "Bologna",
+          "dead": 85,
+          "injured": 200,
+          "date": "2.08.1980"
+        },
+        {
+          "name": "Rapido 905",
+          "dead": 16,
+          "injured": 266,
+          "date": "23.12.1984"
+        }
+      ]
+    },
+    "slide4": {
+      "dato": 135,
+      "copy1": {
+        "it": "ammazzati dalle stragi neofasciste. 8 gli attentati",
+        "eng": "killed by the neofascists massacres"
+      }
+    },
+    "slide3bis": {
+      "dato1": 135,
+      "copy1": {
+        "it": "Uccisi",
+        "eng": "killed"
+      },
+      "dato2": 615,
+      "copy2": {
+        "it": "Feriti",
+        "eng": "Injured "
+      },
+      "copy3": {
+        "it": "Dalle stragi neofasciste",
+        "eng": "In the neo-fascists massacres "
+      }
+    },
+
+    "slide5": {
+      "dato": 84,
+      "copy1": {
+        "it": "Uccisi dalle brigate rosse",
+        "eng": "killed by the red brigades"
+      },
+      "copy2": {
+        "it": "La maggior parte composta da forze dell'ordine, magistrati e politici",
+        "eng": "Mainly between policemen, magistrates and politicians "
+      }
+    },
+
+    "slide1": {
+      "dato": 657,
+      "copy1": {
+        "it": "I gruppi terroristici operativi in italia  tra il 1969 e il 1982",
+        "eng": "Terrorist groups active in Italy between 1969 and 1982"
+      },
+      "dato1": 537,
+      "copy2": {
+        "it": "quelli di sinistra",
+        "eng": "the communists "
+      },
+      "dato2": 120,
+      "copy3": {
+        "it": "quelli di destra",
+        "eng": "the fascists "
+      }
+    },
+
+    "slide2": {
+      "dato": "15000",
+      "copy1": {
+        "it": "arresti per terrorismo nel solo 1977",
+        "eng": "arrests for terrorism in 1977 alone"
+      }
+    },
+
+    "slideEnd1": {
+      "copy": {
+        "it": "Cosa e' successo in italia negli anni 70",
+        "eng": "What happened"
+      }
+    },
+    "slideEnd2": {
+      "copy": {
+        "it": "Abbiamo ripercorso gli eventi, dal 68 fino a bologna",
+        "eng": "We went through the event's timeline, from 68 to 80"
+      }
+    },
+    "slideGroups": {
+      "copy1": {
+        "it": "Le sigle del terrorismo di sinistra",
+        "eng": "The Leftist terrorist groups"
+      },
+      "gruppiSinistra": [
+        {
+          "name": "Gruppi d'Azione Partigiana (GAP)"
+        },
+        {
+          "name": "XXII Ottobre"
+        },
+        {
+          "name": "Collettivo Politico Metropolitano"
+        },
+        {
+          "name": "Brigate Rosse (BR)"
+        },
+        {
+          "name": "Nuclei Armati Proletari (NAP)"
+        },
+        {
+          "name": "Prima Linea"
+        },
+        {
+          "name": "Proletari Armati per il Comunismo (PAC)"
+        },
+        {
+          "name": "Comitati Comunisti Rivoluzionari"
+        },
+        {
+          "name": "Unità Comuniste Combattenti"
+        },
+        {
+          "name": "Formazioni Comuniste Combattenti"
+        },
+        {
+          "name": "Brigata XXVIII marzo"
+        }
+      ],
+      "copy2": {
+        "it": "Le sigle del terrorismo di destra",
+        "eng": "The fascist terrorist groups"
+      },
+      "gruppiDestra": [
+        {
+          "name": "Fronte Nazionale Rivoluzionario"
+        },
+        {
+          "name": "Nuclei Armati Rivoluzionari (NAR)"
+        },
+        {
+          "name": "Ordine Nuovo"
+        },
+        {
+          "name": "Ordine Nero"
+        },
+        {
+          "name": "Terza Posizione"
+        }
+      ]
+    }
+  }
+}
