@@ -1,16 +1,16 @@
 {
-  "main.css": "./static/css/main.6b2bac7c.chunk.css",
-  "main.js": "./static/js/main.c11455f5.chunk.js",
-  "main.js.map": "./static/js/main.c11455f5.chunk.js.map",
+  "main.css": "./static/css/main.5dfeb736.chunk.css",
+  "main.js": "./static/js/main.dcb61da1.chunk.js",
+  "main.js.map": "./static/js/main.dcb61da1.chunk.js.map",
   "static/js/1.30ae8cb7.chunk.js": "./static/js/1.30ae8cb7.chunk.js",
   "static/js/1.30ae8cb7.chunk.js.map": "./static/js/1.30ae8cb7.chunk.js.map",
   "runtime~main.js": "./static/js/runtime~main.4a686d48.js",
   "runtime~main.js.map": "./static/js/runtime~main.4a686d48.js.map",
-  "static/media/index.css": "./static/media/GothamMedium.7ecfa91d.ttf",
-  "static/media/app.css": "./static/media/CachetStd-Book.f4d835ca.woff",
+  "static/media/index.css": "./static/media/GothamMedium.df40e5c5.eot",
+  "static/media/app.css": "./static/media/nemesis_grant-webfont.5f28f26a.woff",
   "static/media/italy.6c65583e.svg": "./static/media/italy.6c65583e.svg",
-  "static/css/main.6b2bac7c.chunk.css.map": "./static/css/main.6b2bac7c.chunk.css.map",
+  "static/css/main.5dfeb736.chunk.css.map": "./static/css/main.5dfeb736.chunk.css.map",
   "index.html": "./index.html",
-  "precache-manifest.ff2f586ffe0919bf8aac4463e3c54a01.js": "./precache-manifest.ff2f586ffe0919bf8aac4463e3c54a01.js",
+  "precache-manifest.a3b528dd63a9ffa5eee2fdc734a40040.js": "./precache-manifest.a3b528dd63a9ffa5eee2fdc734a40040.js",
   "service-worker.js": "./service-worker.js"
 }
